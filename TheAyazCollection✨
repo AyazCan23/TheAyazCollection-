@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Çok Yakında | The Ayaz Collection</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url('arka-plan.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.container {
+  background: rgba(255,255,255,0.08);
+  padding: 60px 70px;
+  border-radius: 30px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.35);
+}
+
+.brand {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 4px;
+  font-size: 18px;
+  color: #e5c77a;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-family: 'Cinzel', serif;
+  font-size: 46px;
+  letter-spacing: 6px;
+  margin-bottom: 20px;
+  color: #f3e7c3;
+}
+
+.tagline {
+  font-size: 17px;
+  opacity: 0.95;
+  margin-bottom: 30px;
+}
+
+.divider {
+  width: 70px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #e5c77a, transparent);
+  margin: 0 auto 30px;
+}
+
+.footer-text {
+  font-size: 14px;
+  letter-spacing: 1px;
+  opacity: 0.85;
+}
+
+@media(max-width: 600px){
+  .container {
+    padding: 40px 30px;
+  }
+  h1 {
+    font-size: 34px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="brand">THE AYAZ COLLECTION</div>
+
+    <h1>ÇOK YAKINDA</h1>
+
+    <div class="divider"></div>
+
+    <div class="tagline">
+      Zamansız tasarımlar.<br>
+      Işıltıyı hisset.
+    </div>
+
+    <div class="footer-text">
+      Yeni koleksiyon için hazır ol ✨
+    </div>
+  </div>
+
+</body>
+</html>
